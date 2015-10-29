@@ -19,3 +19,15 @@ This is a documentation of our vision board.
 * Our simulation have the rules inbound to it.
 * Our product teaches new players who don’t remember how each pieces moves.
 
+###Product: 
+* _What product is it?_
+* Chess Game
+
+* _What makes it stand out?_
+* Easy to play and understand of chess, the rules and restrictions are automatically implemented.
+
+###Business Goals:
+* _How is the product going to benefit the company?_
+* Company from game industry
+* _What are the business goals?_
+* Create a learning environment of a chess game.
