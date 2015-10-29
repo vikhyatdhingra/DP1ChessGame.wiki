@@ -1,6 +1,6 @@
 This is a documentation of our vision board.
 
-**The Product Vision Board:**
+#**The Product Vision Board:**
 ###Vision:
 * _Team Response:_ Chess Game
 * _Reasons:_ 
