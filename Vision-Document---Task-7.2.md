@@ -11,3 +11,11 @@ This is a documentation of our vision board.
 * _Who are the target customers and users?_
 * _Team Response:_ Aimed at everyone as potential consumers and users.
 
+###Needs: 
+* _Which benefit does it provide?_
+* Don’t have to bring the real board game.
+* It proves to be the same simulation of the game.
+* Each pieces have its own limitation and rules automated into them. 
+* Our simulation have the rules inbound to it.
+* Our product teaches new players who don’t remember how each pieces moves.
+
