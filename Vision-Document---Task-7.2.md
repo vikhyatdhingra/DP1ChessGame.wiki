@@ -22,7 +22,6 @@ This is a documentation of our vision board.
 ###Product: 
 * _What product is it?_
 * Chess Game
-
 * _What makes it stand out?_
 * Easy to play and understand of chess, the rules and restrictions are automatically implemented.
 
