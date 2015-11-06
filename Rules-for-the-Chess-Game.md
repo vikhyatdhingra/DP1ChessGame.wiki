@@ -5,6 +5,7 @@ When opposition's "KING" is cornered and unable to make possible escape.
 * _7 8 9_
 * _4 5 6_
 * _1 2 3_ 
+
 Basically imagine your piece is on the origin [5], the following rules will show you how each piece 
 is supposed to be moved.
 
